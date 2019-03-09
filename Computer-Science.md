@@ -5,3 +5,5 @@ http://blog.agupieware.com/2014/05/online-learning-bachelors-level.html - bit ou
 https://medium.com/basecs
 
 http://web.mit.edu/alexmv/6.037/sicp.pdf - Structure and Interpretation of Computer Programs
+
+http://btholt.github.io/four-semesters-of-cs/
